@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Record System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Student Record System</h1>
+
+<h2>Add Student</h2>
+<input type="text" id="roll" placeholder="Roll No">
+<input type="text" id="name" placeholder="Name">
+<input type="text" id="grade" placeholder="Grade">
+<input type="text" id="info" placeholder="Info">
+<button onclick="addStudent()">Add</button>
+
+<h2>Search Student</h2>
+<input type="text" id="searchRoll" placeholder="Enter Roll No">
+<button onclick="searchStudent()">Search</button>
+<p id="result"></p>
+
+<h2>All Students</h2>
+<table border="1" id="table">
+    <tr>
+        <th>Roll</th>
+        <th>Name</th>
+        <th>Grade</th>
+        <th>Info</th>
+    </tr>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
